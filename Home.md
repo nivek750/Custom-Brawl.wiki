@@ -9,3 +9,4 @@ It is a 2d fighting game made for the modder! Users can store their created char
 ## Any help is welcome!
 * Custom coders for game engine
 * Artwork and sound design
+* Game design
